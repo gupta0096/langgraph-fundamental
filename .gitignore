@@ -1,0 +1,48 @@
+# Python cache
+
+**pycache**/
+*.py[cod]
+
+# Virtual environment
+
+.venv/
+
+# Environment variables
+
+.env*
+*.env
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# GenAI artifacts
+
+models/
+data/
+outputs/
+
+# Large model files
+
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Cache
+
+.cache/
